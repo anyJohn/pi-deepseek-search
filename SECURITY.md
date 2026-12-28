@@ -53,7 +53,7 @@ No unresolved high or medium severity security findings were found. The extensio
 ### 5. Verification evidence
 
 - `npm run typecheck` — passed.
-- `npm test` — 16 tests passed, 0 failed.
+- `npm test` — 17 tests passed, 0 failed.
 - `pi -p --no-session -e ~/项目/pi-deepseek-search --mode json "Reply with OK only."` — extension loaded; `deepseek_search` and `deepseek_fetch` registered; model returned `OK`.
 - Secret pattern scan across repository (excluding `node_modules`/lockfile) — no matches.
 - `npm audit` — 0 vulnerabilities.
