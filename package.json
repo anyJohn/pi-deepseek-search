@@ -1,0 +1,52 @@
+{
+  "name": "pi-deepseek-search",
+  "version": "0.1.0",
+  "description": "Pi extension providing DeepSeek web search and page fetch tools with a local-only configuration command.",
+  "license": "MIT",
+  "author": "anyJohn",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "deepseek",
+    "search",
+    "web-search",
+    "web-fetch"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anyJohn/pi-deepseek-search.git"
+  },
+  "homepage": "https://github.com/anyJohn/pi-deepseek-search#readme",
+  "bugs": {
+    "url": "https://github.com/anyJohn/pi-deepseek-search/issues"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "@types/node": "^24.0.0",
+    "typebox": "1.3.27",
+    "typescript": "^5.9.0"
+  }
+}
