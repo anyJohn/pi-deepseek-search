@@ -1,6 +1,6 @@
 {
-  "name": "pi-deepseek-search",
-  "version": "0.1.0",
+  "name": "@anyjohn/pi-deepseek-search",
+  "version": "0.0.1",
   "description": "Pi extension providing DeepSeek web search and page fetch tools with a local-only configuration command.",
   "license": "MIT",
   "author": "anyJohn",

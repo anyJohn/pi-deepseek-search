@@ -1,4 +1,4 @@
-# pi-deepseek-search
+# @anyjohn/pi-deepseek-search
 
 A [Pi](https://pi.dev) extension that adds DeepSeek web search and page fetch tools to Pi, plus a local-only `/deepseek-search` configuration command.
 
@@ -29,6 +29,12 @@ Install as a user package:
 
 ```bash
 pi install ~/项目/pi-deepseek-search
+```
+
+Or install from npm:
+
+```bash
+pi install npm:@anyjohn/pi-deepseek-search
 ```
 
 Or install from GitHub:
